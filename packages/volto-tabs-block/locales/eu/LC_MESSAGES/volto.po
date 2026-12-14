@@ -1,0 +1,439 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Plone\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-02T13:02:57.671Z\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"X-Generator: Poedit 3.4.2\n"
+
+#. Default: "Accordion responsive"
+#: index
+msgid "Accordion responsive"
+msgstr "Akordeoi responsive-a"
+
+#. Default: "Carousel horizontal"
+#: index
+msgid "Carousel horizontal"
+msgstr "Karrusel horizontala"
+
+#. Default: "Carousel vertical (prototype)"
+#: index
+msgid "Carousel vertical (prototype)"
+msgstr "Karrusel bertikala (prototipoa)"
+
+#. Default: "Default"
+#: index
+msgid "Default"
+msgstr "Defektuzkoa"
+
+#. Default: "Horizontal responsive"
+#: index
+msgid "Horizontal responsive"
+msgstr "Horizontala responsive"
+
+#. Default: "Medium"
+#: components/schema
+msgid "Medium"
+msgstr "Ertaina"
+
+#. Default: "Accordion tabs block"
+#: components/variations/accordion/schema
+msgid "accordion-tabs-block"
+msgstr "Akordeoi fitxa blokea"
+
+#. Default: "Add Tab"
+#: widgets/TabsWidget
+msgid "addTab"
+msgstr "gehitu fitxa"
+
+#. Default: "Alignment"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "alignment"
+msgstr "Lerrokatzea"
+
+#. Default: "Asset position"
+#: components/schema
+msgid "assetPosition"
+msgstr "Aktiboaren posizioa"
+
+#. Default: "Asset size"
+#: components/schema
+msgid "assetSize"
+msgstr "Aktiboaren tamaina"
+
+#. Default: "Asset type"
+#: components/schema
+msgid "assetType"
+msgstr "Aktiboaren mota"
+
+#. Default: "Black"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "black"
+msgstr "Beltza"
+
+#. Default: "Blue"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "blue"
+msgstr "Urdina"
+
+#. Default: "Bottom"
+#: components/schema components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "bottom"
+msgstr "Behean"
+
+#. Default: "Brown"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "brown"
+msgstr "Marroia"
+
+#. Default: "Center"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "center"
+msgstr "Erdian"
+
+#. Default: "Color"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "color"
+msgstr "Kolorea"
+
+#. Default: "Dark"
+#: components/variations/carousel/schema
+msgid "dark"
+msgstr "Iluna"
+
+#. Default: "Default"
+#: components/schema components/variations/accordion/schema
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "default"
+msgstr "Defektuzkoa"
+
+#. Default: "Default tabs block"
+#: components/variations/default/schema
+msgid "default-tabs-block"
+msgstr "Defektuzko fitxa blokea"
+
+#. Default: "Description"
+#: components/schema components/variations/accordion/schema
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "description"
+msgstr "Deskribapena"
+
+#. Default: "Green"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "green"
+msgstr "Berdea"
+
+#. Default: "Grey"
+#: components/variations/carousel/schema components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "grey"
+msgstr "Grisa"
+
+#. Default: "Hide empty tabs in view?"
+#: components/schema
+msgid "hideEmptyTabs"
+msgstr "Ezkutatu fitxa hutsak?"
+
+#. Default: "Hide tab title?"
+#: components/schema
+msgid "hideTitle"
+msgstr "Ezkutatu fitxa izenburua?"
+
+#. Default: "Horizontal tabs block"
+#: components/variations/horizontal-responsive/schema
+msgid "horizontal-tabs-block"
+msgstr "Fitxa horizontal blokea"
+
+#. Default: "Huge"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "huge"
+msgstr "Oso handia"
+
+#. Default: "Icon"
+#: components/schema
+msgid "icon"
+msgstr "Ikonoa"
+
+#. Default: "Icon position on the right"
+#: components/variations/accordion/schema
+msgid "icon-position-on-the-right"
+msgstr "Ikonoa eskuman"
+
+#. Default: "Icon name"
+#: components/schema
+msgid "iconName"
+msgstr "Ikono izena"
+
+#. Default: "Image"
+#: components/schema
+msgid "image"
+msgstr "Irudia"
+
+#. Default: "Inverted"
+#: components/variations/accordion/schema
+msgid "inverted"
+msgstr "Alderantzikatua"
+
+#. Default: "Large"
+#: components/schema components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "large"
+msgstr "Handia"
+
+#. Default: "Left"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "left"
+msgstr "Ezkerra"
+
+#. Default: "Left side"
+#: components/schema components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "left-side"
+msgstr "Ezkerrean"
+
+#. Default: "Light"
+#: components/variations/carousel/schema
+msgid "light"
+msgstr "Argia"
+
+#. Default: "Massive"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "massive"
+msgstr "Erraldoia"
+
+#. Default: "Menu"
+#: components/variations/accordion/schema components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "menu"
+msgstr "Menua"
+
+#. Default: "Borderless"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "menu-border-less"
+msgstr "Ertz gabea"
+
+#. Default: "Compact"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "menu-compact"
+msgstr "Trinkoa"
+
+#. Default: "Fluid"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "menu-fluid"
+msgstr "Fluidoa"
+
+#. Default: "Inverted"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "menu-inverted"
+msgstr "Alderantzikatua"
+
+#. Default: "Pointing"
+#: components/variations/accordion/schema components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "menu-pointing"
+msgstr ""
+
+#. Default: "Secondary"
+#: components/variations/accordion/schema components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "menu-secondary"
+msgstr "Bigarren mailakoa"
+
+#. Default: "Stackable"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "menu-stackable"
+msgstr "Pilagarria"
+
+#. Default: "Tabular"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "menu-tabular"
+msgstr "Tabularra"
+
+#. Default: "Text"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "menu-text"
+msgstr "Textua"
+
+#. Default: "Middle"
+#: components/schema
+msgid "middle"
+msgstr "Erdian"
+
+#. Default: "Mini"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "mini"
+msgstr "Mini"
+
+#. Default: "Olive"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "olive"
+msgstr "Oliba"
+
+#. Default: "Orange"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "orange"
+msgstr "Laranja"
+
+#. Default: "Pink"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "pink"
+msgstr "Arrosa"
+
+#. Default: "Position"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "position"
+msgstr "Posizioa"
+
+#. Default: "Position left/right of the icon in the accordion tab"
+#: components/variations/accordion/schema
+msgid "position-left-right-of-the-icon-in-the-accordion-tab"
+msgstr "Ikonoaren ezker/eskuin posizioa akordeoi fitxan"
+
+#. Default: "Purple"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "purple"
+msgstr "Morea"
+
+#. Default: "Red"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "red"
+msgstr "Gorria"
+
+#. Default: "Right"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "right"
+msgstr "Eskuma"
+
+#. Default: "Right side"
+#: components/schema components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "right-side"
+msgstr "Eskuman"
+
+#. Default: "Set the theme for the accordion tabs block"
+#: components/variations/accordion/schema
+msgid "set-the-theme-for-the-accordion-tabs-block"
+msgstr "Ezarri akordeoi fitxa blokearentzat gaia"
+
+#. Default: "Size"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "size"
+msgstr "Tamaina"
+
+#. Default: "Small"
+#: components/schema components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "small"
+msgstr "Txikia"
+
+#. Default: "Space between"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "space-between"
+msgstr "Space between"
+
+#. Default: "Style"
+#: components/variations/accordion/schema components/variations/carousel/schema
+msgid "style"
+msgstr "Estiloa"
+
+#. Default: "Tab"
+#: components/schema
+msgid "tab"
+msgstr "Fitxa"
+
+#. Default: "Tab title"
+#: components/schema
+msgid "tabTitle"
+msgstr "Fitxa izenburua"
+
+#. Default: "Tabs"
+#: components/schema
+msgid "tabs"
+msgstr "Fitxak"
+
+#. Default: "Tabs block"
+#: components/schema
+msgid "tabs-block"
+msgstr "Fitxa blokea"
+
+#. Default: "Teal"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "teal"
+msgstr "Berde urdinxka"
+
+#. Default: "Theme"
+#: components/variations/accordion/schema components/variations/carousel/schema
+msgid "theme"
+msgstr "Gaia"
+
+#. Default: "Tiny"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "tiny"
+msgstr "Ñimiñoa"
+
+#. Default: "Title"
+#: components/schema
+msgid "title"
+msgstr "Izenburua"
+
+#. Default: "Top"
+#: components/schema components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "top"
+msgstr "Goian"
+
+#. Default: "Vertical align"
+#: components/schema
+msgid "vertical-align"
+msgstr "Bertikalki lerrokatu"
+
+#. Default: "Violet"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "violet"
+msgstr "Bioleta"
+
+#. Default: "Yellow"
+#: components/variations/default/schema
+#: components/variations/horizontal-responsive/schema
+msgid "yellow"
+msgstr "Horia"
